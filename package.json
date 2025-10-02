@@ -1,0 +1,19 @@
+{
+  "name": "caffe-fullstack",
+  "version": "1.0.0",
+  "description": "Fullstack Cafe Application - Laravel Backend + React Frontend with Admin Panel",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && node server.js",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "setup": "npm run install:all"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "private": true
+}
